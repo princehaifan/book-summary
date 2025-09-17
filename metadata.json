@@ -1,0 +1,5 @@
+{
+  "name": "Book Summarizer",
+  "description": "An intelligent tool that generates concise and insightful summaries of books. Simply provide the book title and author, select a summary type, and get a tailored summary powered by AI.",
+  "requestFramePermissions": []
+}
